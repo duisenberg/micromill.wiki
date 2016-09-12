@@ -23,8 +23,9 @@ G19                  - issues an error
 G20                  - prog coords are inch (only partially supported, obsolete system)
 G21                  - prog coords are mm
 G28                  - Home pos /0 0 0
-G82 XYZ RPLF         - Drill a hole     Z-bottom hole, R-retractpos P-dwelltime F-feed L-repeats
-G83 XYZ RPQLF        - Drill with Peck -Z-bottom hole, R-retractpos P-dwelltime Q-incrperpeck  L-num repeats
+G81 XYZ RFL          - Drill feed in rapid out w/o dwell Z-bottom hole, R-retractpos, F-feedrate, L-num repeats (FL optional)
+G82 XYZ RFPL         - Drill feed in rapid out with dwell   Z-bottom hole, R-retractpos P-dwelltime F-feed, L-repeats (PFL optional)
+G83 XYZ RPQLF        - Drill with Peck -Z-bottom hole, R-retractpos P-dwelltime Q-incrperpeck  L-repeats (PLF optional)
 G90                  - all positions absolute (default) - see below
 G90.1                - arc centers (IJ) absolute        - see below
 G91                  - all further positions relative   - see below
